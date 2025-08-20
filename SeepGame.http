@@ -1,0 +1,6 @@
+@SeepGame_HostAddress = http://localhost:5263
+
+GET {{SeepGame_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

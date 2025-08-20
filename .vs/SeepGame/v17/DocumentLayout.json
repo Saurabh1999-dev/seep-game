@@ -1,0 +1,610 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\controllers\\actionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:controllers\\actionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\controllers\\handscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:controllers\\handscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\controllers\\botscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:controllers\\botscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\services\\handservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:services\\handservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\services\\botservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:services\\botservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\responses\\handsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\responses\\handsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\controllers\\bidcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:controllers\\bidcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\responses\\bidstartsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\responses\\bidstartsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\services\\bidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:services\\bidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\services\\inmemorybidsnapshotstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:services\\inmemorybidsnapshotstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\interfaces\\ibidsnapshotstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\interfaces\\ibidsnapshotstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|d:\\Saurabh\\Seep-game-new-latest\\seep-fe\\src\\components\\PlayingCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|d:\\Saurabh\\Seep-game-new-latest\\seep-fe\\src\\lib\\api\\bid.api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\interfaces\\ibidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\interfaces\\ibidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\services\\inmemoryhandsnapshotstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:services\\inmemoryhandsnapshotstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\interfaces\\ihandsnapshotstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\interfaces\\ihandsnapshotstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\responses\\playactionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\responses\\playactionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\requests\\playactionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\requests\\playactionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\responses\\placebidresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\responses\\placebidresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\requests\\placebidrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\requests\\placebidrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\responses\\carddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\responses\\carddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\responses\\housedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\responses\\housedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\requests\\startbidrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\requests\\startbidrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\responses\\bidstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\responses\\bidstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\responses\\gameresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\responses\\gameresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\requests\\starthandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\requests\\starthandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\interfaces\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\interfaces\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\interfaces\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\interfaces\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\contracts\\requests\\creategamerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:contracts\\requests\\creategamerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\data\\seepdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:data\\seepdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\entities\\gamerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:entities\\gamerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|d:\\saurabh\\seep-game-new-latest\\seepgame\\migrations\\20250818120032_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CBEA960-3AC8-464F-9119-F711F65CDDC6}|SeepGame.csproj|solutionrelative:migrations\\20250818120032_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BotsController.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Controllers\\BotsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BotsController.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Controllers\\BotsController.cs",
+              "RelativeToolTip": "Controllers\\BotsController.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAgwD0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:01:09.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BotService.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\BotService.cs",
+              "RelativeDocumentMoniker": "Services\\BotService.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\BotService.cs",
+              "RelativeToolTip": "Services\\BotService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:00:23.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HandsController.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Controllers\\HandsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HandsController.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Controllers\\HandsController.cs",
+              "RelativeToolTip": "Controllers\\HandsController.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAADwvxoAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:07:55.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HandSnapshot.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\HandSnapshot.cs",
+              "RelativeDocumentMoniker": "Contracts\\Responses\\HandSnapshot.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\HandSnapshot.cs",
+              "RelativeToolTip": "Contracts\\Responses\\HandSnapshot.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAjwB4AAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T09:47:37.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ActionsController.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Controllers\\ActionsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ActionsController.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Controllers\\ActionsController.cs",
+              "RelativeToolTip": "Controllers\\ActionsController.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAgwFEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:42:20.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HandService.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\HandService.cs",
+              "RelativeDocumentMoniker": "Services\\HandService.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\HandService.cs",
+              "RelativeToolTip": "Services\\HandService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:07:33.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAAwCUAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T09:21:44.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GamesController.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "Controllers\\GamesController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:44:49.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BidController.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Controllers\\BidController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BidController.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Controllers\\BidController.cs",
+              "RelativeToolTip": "Controllers\\BidController.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAvwCEAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:03:44.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BidStartSnapshot.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\BidStartSnapshot.cs",
+              "RelativeDocumentMoniker": "Contracts\\Responses\\BidStartSnapshot.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\BidStartSnapshot.cs",
+              "RelativeToolTip": "Contracts\\Responses\\BidStartSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAiwAcAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T11:04:02.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BidService.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\BidService.cs",
+              "RelativeDocumentMoniker": "Services\\BidService.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\BidService.cs",
+              "RelativeToolTip": "Services\\BidService.cs",
+              "ViewState": "AQIAAHYAAAAAAAAAAAAvwIgAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T11:03:59.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InMemoryBidSnapshotStore.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\InMemoryBidSnapshotStore.cs",
+              "RelativeDocumentMoniker": "Services\\InMemoryBidSnapshotStore.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\InMemoryBidSnapshotStore.cs",
+              "RelativeToolTip": "Services\\InMemoryBidSnapshotStore.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAcwBQAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:17:51.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IBidSnapshotStore.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Interfaces\\IBidSnapshotStore.cs",
+              "RelativeDocumentMoniker": "Contracts\\Interfaces\\IBidSnapshotStore.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Interfaces\\IBidSnapshotStore.cs",
+              "RelativeToolTip": "Contracts\\Interfaces\\IBidSnapshotStore.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:01:52.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "bid.api.ts",
+              "DocumentMoniker": "d:\\Saurabh\\Seep-game-new-latest\\seep-fe\\src\\lib\\api\\bid.api.ts",
+              "RelativeDocumentMoniker": "..\\seep-fe\\src\\lib\\api\\bid.api.ts",
+              "ToolTip": "d:\\Saurabh\\Seep-game-new-latest\\seep-fe\\src\\lib\\api\\bid.api.ts",
+              "RelativeToolTip": "..\\seep-fe\\src\\lib\\api\\bid.api.ts",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAtwCEAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-20T04:23:37.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PlayingCard.tsx",
+              "DocumentMoniker": "d:\\Saurabh\\Seep-game-new-latest\\seep-fe\\src\\components\\PlayingCard.tsx",
+              "RelativeDocumentMoniker": "..\\seep-fe\\src\\components\\PlayingCard.tsx",
+              "ToolTip": "d:\\Saurabh\\Seep-game-new-latest\\seep-fe\\src\\components\\PlayingCard.tsx",
+              "RelativeToolTip": "..\\seep-fe\\src\\components\\PlayingCard.tsx",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAtwCoAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-20T04:23:39.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IBidService.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Interfaces\\IBidService.cs",
+              "RelativeDocumentMoniker": "Contracts\\Interfaces\\IBidService.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Interfaces\\IBidService.cs",
+              "RelativeToolTip": "Contracts\\Interfaces\\IBidService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAkAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:01:31.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GameService.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\GameService.cs",
+              "RelativeDocumentMoniker": "Services\\GameService.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\GameService.cs",
+              "RelativeToolTip": "Services\\GameService.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAuwEUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:44:14.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InMemoryHandSnapshotStore.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\InMemoryHandSnapshotStore.cs",
+              "RelativeDocumentMoniker": "Services\\InMemoryHandSnapshotStore.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Services\\InMemoryHandSnapshotStore.cs",
+              "RelativeToolTip": "Services\\InMemoryHandSnapshotStore.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:06:44.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IHandSnapshotStore.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Interfaces\\IHandSnapshotStore.cs",
+              "RelativeDocumentMoniker": "Contracts\\Interfaces\\IHandSnapshotStore.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Interfaces\\IHandSnapshotStore.cs",
+              "RelativeToolTip": "Contracts\\Interfaces\\IHandSnapshotStore.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:05:59.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PlayActionResult.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\PlayActionResult.cs",
+              "RelativeDocumentMoniker": "Contracts\\Responses\\PlayActionResult.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\PlayActionResult.cs",
+              "RelativeToolTip": "Contracts\\Responses\\PlayActionResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:36:55.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PlayActionRequest.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Requests\\PlayActionRequest.cs",
+              "RelativeDocumentMoniker": "Contracts\\Requests\\PlayActionRequest.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Requests\\PlayActionRequest.cs",
+              "RelativeToolTip": "Contracts\\Requests\\PlayActionRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAYAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:36:07.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PlaceBidResult.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\PlaceBidResult.cs",
+              "RelativeDocumentMoniker": "Contracts\\Responses\\PlaceBidResult.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\PlaceBidResult.cs",
+              "RelativeToolTip": "Contracts\\Responses\\PlaceBidResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T04:20:41.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PlaceBidRequest.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Requests\\PlaceBidRequest.cs",
+              "RelativeDocumentMoniker": "Contracts\\Requests\\PlaceBidRequest.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Requests\\PlaceBidRequest.cs",
+              "RelativeToolTip": "Contracts\\Requests\\PlaceBidRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T04:20:25.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CardDto.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\CardDto.cs",
+              "RelativeDocumentMoniker": "Contracts\\Responses\\CardDto.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\CardDto.cs",
+              "RelativeToolTip": "Contracts\\Responses\\CardDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:51:36.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HouseDto.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\HouseDto.cs",
+              "RelativeDocumentMoniker": "Contracts\\Responses\\HouseDto.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\HouseDto.cs",
+              "RelativeToolTip": "Contracts\\Responses\\HouseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:20:21.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-18T11:28:19.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "StartBidRequest.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Requests\\StartBidRequest.cs",
+              "RelativeDocumentMoniker": "Contracts\\Requests\\StartBidRequest.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Requests\\StartBidRequest.cs",
+              "RelativeToolTip": "Contracts\\Requests\\StartBidRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:59:41.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BidState.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\BidState.cs",
+              "RelativeDocumentMoniker": "Contracts\\Responses\\BidState.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\BidState.cs",
+              "RelativeToolTip": "Contracts\\Responses\\BidState.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAD4vw0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:00:21.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "GameResponse.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\GameResponse.cs",
+              "RelativeDocumentMoniker": "Contracts\\Responses\\GameResponse.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Responses\\GameResponse.cs",
+              "RelativeToolTip": "Contracts\\Responses\\GameResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:41:24.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "StartHandRequest.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Requests\\StartHandRequest.cs",
+              "RelativeDocumentMoniker": "Contracts\\Requests\\StartHandRequest.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Requests\\StartHandRequest.cs",
+              "RelativeToolTip": "Contracts\\Requests\\StartHandRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:05:22.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IGameService.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Interfaces\\IGameService.cs",
+              "RelativeDocumentMoniker": "Contracts\\Interfaces\\IGameService.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Interfaces\\IGameService.cs",
+              "RelativeToolTip": "Contracts\\Interfaces\\IGameService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:42:21.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IGameRepository.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Interfaces\\IGameRepository.cs",
+              "RelativeDocumentMoniker": "Contracts\\Interfaces\\IGameRepository.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Interfaces\\IGameRepository.cs",
+              "RelativeToolTip": "Contracts\\Interfaces\\IGameRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:41:53.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20250818120032_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Migrations\\20250818120032_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250818120032_InitialCreate.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Migrations\\20250818120032_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250818120032_InitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:00:32.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreateGameRequest.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Requests\\CreateGameRequest.cs",
+              "RelativeDocumentMoniker": "Contracts\\Requests\\CreateGameRequest.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Contracts\\Requests\\CreateGameRequest.cs",
+              "RelativeToolTip": "Contracts\\Requests\\CreateGameRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:40:55.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SeepDbContext.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Data\\SeepDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\SeepDbContext.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Data\\SeepDbContext.cs",
+              "RelativeToolTip": "Data\\SeepDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:36:49.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GameRecord.cs",
+              "DocumentMoniker": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Entities\\GameRecord.cs",
+              "RelativeDocumentMoniker": "Entities\\GameRecord.cs",
+              "ToolTip": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\Entities\\GameRecord.cs",
+              "RelativeToolTip": "Entities\\GameRecord.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:36:17.079Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

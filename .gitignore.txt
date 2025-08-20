@@ -1,0 +1,50 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+out/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# ASP.NET temporary files
+App_Data/
+*.log
+*.vspscc
+_ReSharper.*
+*.DotSettings.user
+
+# Publish outputs
+*.publish.xml
+*.deploy.cmd
+*.dbmdl
+*.bak
+*.backup
+
+# Test results
+TestResults/
+*.trx
+
+# Others
+*.cache
+*.pdb
+*.mdb
+*.log
+*.userprefs
+*.orig
+*.DS_Store
