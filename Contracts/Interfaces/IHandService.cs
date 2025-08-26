@@ -10,5 +10,6 @@ namespace SeepGame.Contracts.Interfaces
         Task<HandSnapshot?> GetLatestAsync(Guid gameId, CancellationToken ct);
         Task<PlayActionResult?> PlayAsync(Guid gameId, PlayActionRequest request, CancellationToken ct);
         Task StoreAsync(HandSnapshot snapshot, CancellationToken ct);
+        Task<HandSnapshot?> CompleteAfterChaalAsync(Guid gameId, CancellationToken ct);
     }
 }

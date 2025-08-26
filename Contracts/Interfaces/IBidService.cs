@@ -10,5 +10,6 @@ namespace SeepGame.Contracts.Interfaces
         Task<BidStartSnapshot?> StartBidAsync(Guid gameId, StartBidRequest request, CancellationToken ct);
         Task<BidStartSnapshot?> ReshuffleAsync(Guid gameId, CancellationToken ct);
         Task<PlaceBidResult?> PlaceBidAsync(Guid gameId, PlaceBidRequest request, CancellationToken ct);
+
     }
 }

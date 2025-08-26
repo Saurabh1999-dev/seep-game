@@ -34,15 +34,15 @@ namespace SeepGame.Controllers
         //    return Ok(snapshot);
         //}
 
-        //[HttpPost("complete-after-chaal")]
-        //[ProducesResponseType(typeof(HandSnapshot), 200)]
-        //[ProducesResponseType(404)]
-        //public async Task<IActionResult> CompleteAfterChaal([FromRoute] Guid gameId, CancellationToken ct)
-        //{
-        //    var snapshot = await _handService.CompleteAfterChaalAsync(gameId, ct);
-        //    if (snapshot is null) return NotFound(new { message = "Cannot complete dealing yet." });
-        //    return Ok(snapshot);
-        //}
+        [HttpPost("complete-after-chaal")]
+        [ProducesResponseType(typeof(HandSnapshot), 200)]
+        [ProducesResponseType(404)]
+        public async Task<IActionResult> CompleteAfterChaal([FromRoute] Guid gameId, CancellationToken ct)
+        {
+            var snapshot = await _handService.CompleteAfterChaalAsync(gameId, ct);
+            if (snapshot is null) return NotFound(new { message = "Cannot complete dealing yet." });
+            return Ok(snapshot);
+        }
 
         [HttpGet("latest")]
         [ProducesResponseType(typeof(HandSnapshot), 200)]

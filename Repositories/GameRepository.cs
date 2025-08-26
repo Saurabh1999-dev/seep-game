@@ -26,23 +26,44 @@ namespace SeepGame.Repositories
 
         public async Task<GameRecord> CreateAsync(int rulesVersion, long seed, CancellationToken ct)
         {
-            var rec = new GameRecord
+            try
             {
-                Id = Guid.NewGuid(),
-                RulesVersion = rulesVersion,
-                Seed = seed
-            };
-            _db.Games.Add(rec);
-            await _db.SaveChangesAsync(ct);
-            return rec;
+                var rec = new GameRecord
+                {
+                    Id = Guid.NewGuid(),
+                    RulesVersion = rulesVersion,
+                    Seed = seed,
+                    CreatedAt = DateTime.UtcNow
+                };
+
+                _db.Games.Add(rec);
+                await _db.SaveChangesAsync(ct);
+
+                return rec;
+            }
+            catch (Exception ex)
+            {
+                // Log and rethrow with more context
+                throw new InvalidOperationException($"Failed to create game record: {ex.Message}", ex);
+            }
         }
 
+        // UPDATE your existing DeleteAsync method:
         public async Task DeleteAsync(Guid id, CancellationToken ct)
         {
-            var rec = await _db.Games.FirstOrDefaultAsync(x => x.Id == id, ct);
-            if (rec is null) return;
-            _db.Games.Remove(rec);
-            await _db.SaveChangesAsync(ct);
+            try
+            {
+                var rec = await _db.Games.FirstOrDefaultAsync(x => x.Id == id, ct);
+                if (rec != null)
+                {
+                    _db.Games.Remove(rec);
+                    await _db.SaveChangesAsync(ct);
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new InvalidOperationException($"Failed to delete game {id}: {ex.Message}", ex);
+            }
         }
     }
 }

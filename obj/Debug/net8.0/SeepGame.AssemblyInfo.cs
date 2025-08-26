@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SeepGame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+01dc9819b0714ee434b5046d250000a22c72499d")]
 [assembly: System.Reflection.AssemblyProductAttribute("SeepGame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SeepGame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

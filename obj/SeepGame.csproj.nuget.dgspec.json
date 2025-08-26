@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\SeepGame.csproj": {}
+    "D:\\Saurabh\\seepGameGit\\seep-gameBE\\SeepGame.csproj": {}
   },
   "projects": {
-    "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\SeepGame.csproj": {
+    "D:\\Saurabh\\seepGameGit\\seep-gameBE\\SeepGame.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\SeepGame.csproj",
+        "projectUniqueName": "D:\\Saurabh\\seepGameGit\\seep-gameBE\\SeepGame.csproj",
         "projectName": "SeepGame",
-        "projectPath": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\SeepGame.csproj",
+        "projectPath": "D:\\Saurabh\\seepGameGit\\seep-gameBE\\SeepGame.csproj",
         "packagesPath": "C:\\Users\\MY PC\\.nuget\\packages\\",
-        "outputPath": "D:\\Saurabh\\Seep-game-new-latest\\SeepGame\\obj\\",
+        "outputPath": "D:\\Saurabh\\seepGameGit\\seep-gameBE\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\MY PC\\AppData\\Roaming\\NuGet\\NuGet.Config",

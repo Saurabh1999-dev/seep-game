@@ -1,5 +1,4 @@
 ﻿using SeepGame.Contracts.Interfaces;
-using SeepGame.Contracts.Requests;
 using SeepGame.Contracts.Responses;
 using System.Collections.Concurrent;
 
@@ -7,31 +6,31 @@ namespace SeepGame.Services
 {
     public class InMemoryBidSnapshotStore : IBidSnapshotStore
     {
-        private static readonly ConcurrentDictionary<Guid, BidStartSnapshot> _byGame = new();
-        private static readonly ConcurrentDictionary<Guid, PlaceBidResult> _placed = new();
+        private static readonly ConcurrentDictionary<Guid, BidStartSnapshot> _bidSnapshots = new();
+        private static readonly ConcurrentDictionary<Guid, PlaceBidResult> _placedBids = new();
 
         public Task StoreAsync(BidStartSnapshot snapshot, CancellationToken ct)
         {
-            _byGame[snapshot.GameId] = snapshot;
+            _bidSnapshots[snapshot.GameId] = snapshot;
             return Task.CompletedTask;
         }
 
         public Task<BidStartSnapshot?> GetLatestAsync(Guid gameId, CancellationToken ct)
         {
-            _byGame.TryGetValue(gameId, out var snap);
-            return Task.FromResult(snap);
+            _bidSnapshots.TryGetValue(gameId, out var snapshot);
+            return Task.FromResult(snapshot);
         }
 
         public Task StorePlacedBidAsync(Guid gameId, PlaceBidResult result, CancellationToken ct)
         {
-            _placed[gameId] = result;
+            _placedBids[gameId] = result;
             return Task.CompletedTask;
         }
 
         public Task<PlaceBidResult?> GetPlacedBidAsync(Guid gameId, CancellationToken ct)
         {
-            _placed.TryGetValue(gameId, out var res);
-            return Task.FromResult(res);
+            _placedBids.TryGetValue(gameId, out var result);
+            return Task.FromResult(result);
         }
     }
 }

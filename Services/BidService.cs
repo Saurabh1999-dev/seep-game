@@ -1,250 +1,231 @@
-﻿using System.Security.Cryptography;
-using SeepGame.Contracts.Interfaces;
+﻿using SeepGame.Contracts.Interfaces;
 using SeepGame.Contracts.Requests;
 using SeepGame.Contracts.Responses;
+using Microsoft.Extensions.Logging;
+using SeepGame.Models;
 
 namespace SeepGame.Services
 {
     public class BidService : IBidService
     {
-        private readonly IGameRepository _games;
-        private readonly IBidSnapshotStore _store;
-        private readonly IHandSnapshotStore _handsStore;
+        private readonly IGameRepository _gameRepo;
+        private readonly IBidSnapshotStore _bidStore;
+        private readonly ILogger<BidService> _logger;
+        private readonly IDeckService _deckService;
 
-        public BidService(IGameRepository games, IBidSnapshotStore store, IHandSnapshotStore handsStore)
+        public BidService(
+            IGameRepository gameRepo,
+            IBidSnapshotStore bidStore,
+            ILogger<BidService> logger,
+            IDeckService deckService)
         {
-            _games = games;
-            _store = store;
-            _handsStore = handsStore;
+            _gameRepo = gameRepo;
+            _bidStore = bidStore;
+            _logger = logger;
+            _deckService = deckService;
         }
 
         public async Task<BidStartSnapshot?> StartBidAsync(Guid gameId, StartBidRequest request, CancellationToken ct)
         {
-            var game = await _games.GetAsync(gameId, ct);
-            if (game is null) return null;
-
-            int handNumber = 1;
-            int dealerSeat = request.DealerSeat.HasValue ? Math.Clamp(request.DealerSeat.Value, 0, 3) : 0; // keep simple
-            int bidderSeat = 0; // Forehand Seat0 in this flow
-
-            long salt = NewSalt();
-            int attempts = 0;
-            long chosenSeed = 0;
-
-            CardDto[][] seatHands4 = new CardDto[4][] { Array.Empty<CardDto>(), Array.Empty<CardDto>(), Array.Empty<CardDto>(), Array.Empty<CardDto>() };
-            CardDto[] floor4 = Array.Empty<CardDto>();
-
-            while (true)
+            try
             {
-                attempts++;
+                var game = await _gameRepo.GetAsync(gameId, ct);
+                if (game == null) return null;
+                var last = await _bidStore.GetLatestAsync(gameId, ct);
+                var handNumber = 1;
+                var dealerSeat = 3;
+                var bidderSeat = GetNextSeat(dealerSeat);
+                var attempt = (last?.HandNumber == handNumber ? (last.ShuffleAttempt + 1) : 1);
+                var deck = CreateShuffledDeck(game.Seed, handNumber, attempt);
+                var bidderCards = deck.Take(4).ToArray();
+                var tableCards = deck.Skip(4).Take(4).ToArray();
 
-                var deckRaw = FullDeck().ToList();
-                long attemptSeed = MixSeedWithSalt(game.Seed, handNumber, dealerSeat, attempts, salt);
-                Shuffle(deckRaw, attemptSeed);
-
-                int idx = 0;
-                CardDto Draw()
+                var snapshot = new BidStartSnapshot
                 {
-                    if (idx >= deckRaw.Count) throw new InvalidOperationException("Deck exhausted unexpectedly.");
-                    var t = deckRaw[idx++];
-                    return ToCardDto(t);
-                }
+                    GameId = gameId,
+                    HandNumber = handNumber,
+                    DealerSeat = dealerSeat,
+                    BidderSeat = bidderSeat,
+                    BidderCards = bidderCards.Select(MapToCardDto).ToArray(),
+                    FloorFaceDown = tableCards.Select(c => c.CaptureValue).ToArray(),
+                    ShuffleSeed = game.Seed,
+                    ShuffleAttempt = attempt,
+                    Salt = GenerateSalt(),
+                    CreatedAt = DateTime.UtcNow
+                };
 
-                var s0 = new List<CardDto>(4);
-                var s1 = new List<CardDto>(4);
-                var s2 = new List<CardDto>(4);
-                var s3 = new List<CardDto>(4);
-                for (int i = 0; i < 4; i++) s0.Add(Draw());
-                for (int i = 0; i < 4; i++) s1.Add(Draw());
-                for (int i = 0; i < 4; i++) s2.Add(Draw());
-                for (int i = 0; i < 4; i++) s3.Add(Draw());
-                seatHands4 = new[] { s0.ToArray(), s1.ToArray(), s2.ToArray(), s3.ToArray() };
-
-                var f4 = new List<CardDto>(4);
-                for (int i = 0; i < 4; i++) f4.Add(Draw());
-                floor4 = f4.ToArray();
-
-                bool forehandHasQualifying = seatHands4[0].Any(c => c.Value >= 9);
-                if (forehandHasQualifying)
-                {
-                    chosenSeed = attemptSeed;
-                    break;
-                }
-
-                if (attempts > 50)
-                {
-                    chosenSeed = attemptSeed;
-                    break;
-                }
+                await _bidStore.StoreAsync(snapshot, ct);
+                return snapshot;
             }
-
-            var snapshot = new BidStartSnapshot
+            catch
             {
-                GameId = game.Id,
-                HandNumber = handNumber,
-                DealerSeat = dealerSeat,
-                BidderSeat = bidderSeat,
-                BidderCards = seatHands4[0],
-                FloorFaceDown = new[] { 0, 1, 2, 3 },
-                ShuffleSeed = chosenSeed,
-                ShuffleAttempt = attempts,
-                Salt = salt,
-                CreatedAt = DateTime.UtcNow
-            };
-
-            await _store.StoreAsync(snapshot, ct);
-            return snapshot;
+                throw;
+            }
         }
 
-        public Task<BidStartSnapshot?> ReshuffleAsync(Guid gameId, CancellationToken ct)
-            => StartBidAsync(gameId, new StartBidRequest(), ct);
+        public async Task<BidStartSnapshot?> ReshuffleAsync(Guid gameId, CancellationToken ct)
+        {
+            try
+            {
+                // Get current bid state
+                var currentBid = await _bidStore.GetLatestAsync(gameId, ct);
+                if (currentBid == null)
+                {
+                    _logger.LogWarning("No bid state found for game {GameId} reshuffle", gameId);
+                    return null;
+                }
+
+                _logger.LogInformation("Reshuffling for game {GameId}, attempt {Attempt}",
+                    gameId, currentBid.ShuffleAttempt + 1);
+
+                // Get game for seed
+                var game = await _gameRepo.GetAsync(gameId, ct);
+                if (game == null) return null;
+
+                // Create new shuffle with incremented attempt
+                var shuffleAttempt = currentBid.ShuffleAttempt + 1;
+                var deck = CreateShuffledDeck(game.Seed, currentBid.HandNumber, shuffleAttempt);
+
+                // Deal new cards
+                var bidderCards = deck.Take(4).ToArray();
+                var tableCards = deck.Skip(4).Take(4).ToArray();
+
+                // Create new snapshot with same seats but new cards
+                var snapshot = new BidStartSnapshot
+                {
+                    GameId = gameId,
+                    HandNumber = currentBid.HandNumber,
+                    DealerSeat = currentBid.DealerSeat,
+                    BidderSeat = currentBid.BidderSeat,
+                    BidderCards = bidderCards.Select(MapToCardDto).ToArray(),
+                    FloorFaceDown = tableCards.Select(c => c.CaptureValue).ToArray(),
+                    ShuffleSeed = game.Seed,
+                    ShuffleAttempt = shuffleAttempt,
+                    Salt = GenerateSalt(),
+                    CreatedAt = DateTime.UtcNow
+                };
+
+                // Store new snapshot
+                await _bidStore.StoreAsync(snapshot, ct);
+
+                return snapshot;
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Failed to reshuffle game {GameId}", gameId);
+                throw;
+            }
+        }
 
         public async Task<PlaceBidResult?> PlaceBidAsync(Guid gameId, PlaceBidRequest request, CancellationToken ct)
         {
-            var snap = await _store.GetLatestAsync(gameId, ct);
-            if (snap is null) return null;
-
-            int value = request.Value;
-            if (value < 9 || value > 13)
-                throw new ArgumentOutOfRangeException(nameof(request.Value), "Bid must be between 9 and 13.");
-
-            // Rebuild partial deal: 4 to each seat, then 4 floor
-            var deckRaw = FullDeck().ToList();
-            Shuffle(deckRaw, snap.ShuffleSeed);
-
-            int idx = 0;
-            CardDto Draw()
+            try
             {
-                if (idx >= deckRaw.Count) throw new InvalidOperationException("Deck exhausted unexpectedly.");
-                var t = deckRaw[idx++];
-                return ToCardDto(t);
-            }
-
-            var s0 = new List<CardDto>(4);
-            var s1 = new List<CardDto>(4);
-            var s2 = new List<CardDto>(4);
-            var s3 = new List<CardDto>(4);
-            for (int i = 0; i < 4; i++) s0.Add(Draw());
-            for (int i = 0; i < 4; i++) s1.Add(Draw());
-            for (int i = 0; i < 4; i++) s2.Add(Draw());
-            for (int i = 0; i < 4; i++) s3.Add(Draw());
-
-            var floorCards = new List<CardDto>(4);
-            for (int i = 0; i < 4; i++) floorCards.Add(Draw());
-
-            // Must hold exact V (Seat0)
-            bool holdsExact = s0.Any(c => c.Value == value);
-            if (!holdsExact)
-                throw new InvalidOperationException($"You must hold a card equal to {value} to place this bid.");
-
-            // Floor must be able to make V (single or subset)
-            bool tableHasExact = floorCards.Any(c => c.Value == value);
-            bool tableHasSubset = tableHasExact || AnySubsetSumsTo(floorCards.Select(c => c.Value).ToArray(), value);
-            //if (!tableHasSubset)
-            //    throw new InvalidOperationException($"Table cards cannot make {value}. Select another bid.");
-
-            // Initialize partial snapshot (4 each + revealed floor, Seat0 turn)
-            var partial = new HandSnapshot
-            {
-                GameId = snap.GameId,
-                HandNumber = snap.HandNumber,
-                DealerSeat = snap.DealerSeat,
-                TurnSeat = 0,
-                Hands = new[]
+                // Get current bid state (preview snapshot)
+                var bidState = await _bidStore.GetLatestAsync(gameId, ct);
+                if (bidState == null)
                 {
-                    s0.ToArray(),
-                    s1.ToArray(),
-                    s2.ToArray(),
-                    s3.ToArray()
-                },
-                FloorLoose = floorCards.ToArray(),
-                Houses = Array.Empty<HouseDto>(),
-                CreatedAt = DateTime.UtcNow
-            };
+                    _logger.LogWarning("No bid state found for game {GameId}", gameId);
+                    return null; // Controller returns 404
+                }
 
-            await _handsStore.StoreAsync(partial, ct);
+                // 1) Validate bid range
+                if (request.Value < 9 || request.Value > 13)
+                {
+                    throw new ArgumentOutOfRangeException(nameof(request.Value),
+                        "Bid must be between 9 and 13 (inclusive).");
+                }
 
-            var result = new PlaceBidResult
+
+                var hasExactlyBid = bidState.BidderCards.Any(c => c.Value == request.Value);
+                if (!hasExactlyBid)
+                {
+                    var previewVals = string.Join(",", bidState.BidderCards.Select(c => c.Value));
+                    var reason =
+                       $"At least one card in you hand must equal {request.Value}.";
+                    throw new InvalidOperationException($"Invalid bid: {reason}");
+                }
+
+                _logger.LogInformation("Placing bid {BidValue} for game {GameId}", request.Value, gameId);
+                var game = await _gameRepo.GetAsync(gameId, ct);
+                if (game == null)
+                {
+                    _logger.LogWarning("Game {GameId} not found when placing bid", gameId);
+                    return null;
+                }
+                var deck = CreateShuffledDeck(game.Seed, bidState.HandNumber, bidState.ShuffleAttempt);
+                var tableCards = deck.Skip(4).Take(4).ToArray();
+
+                var result = new PlaceBidResult
+                {
+                    GameId = gameId,
+                    HandNumber = bidState.HandNumber,
+                    DealerSeat = bidState.DealerSeat,
+                    BidderSeat = bidState.BidderSeat,
+                    Value = request.Value,
+                    PlacedAt = DateTime.UtcNow,
+                    TableCards = tableCards.Select(MapToCardDto).ToArray()
+                };
+
+                await _bidStore.StorePlacedBidAsync(gameId, result, ct);
+
+                _logger.LogInformation("Bid {BidValue} placed successfully for game {GameId}", request.Value, gameId);
+                return result;
+            }
+            catch (ArgumentOutOfRangeException ex)
             {
-                GameId = snap.GameId,
-                HandNumber = snap.HandNumber,
-                DealerSeat = snap.DealerSeat,
-                BidderSeat = snap.BidderSeat,
-                Value = value,
-                PlacedAt = DateTime.UtcNow,
-                TableCards = floorCards.ToArray()
-            };
-
-            await _store.StorePlacedBidAsync(gameId, result, ct);
-            return result;
-        }
-
-        // Helpers
-
-        private static IEnumerable<(string Suit, string Rank, int Value)> FullDeck()
-        {
-            string[] suits = { "Spades", "Hearts", "Diamonds", "Clubs" };
-            (string Rank, int Value)[] ranks =
+                _logger.LogWarning(ex, "Bad bid value for game {GameId}", gameId);
+                throw;
+            }
+            catch (InvalidOperationException ex)
             {
-                ("Ace",1), ("Two",2), ("Three",3), ("Four",4), ("Five",5),
-                ("Six",6), ("Seven",7), ("Eight",8), ("Nine",9), ("Ten",10),
-                ("Jack",11), ("Queen",12), ("King",13)
-            };
-            foreach (var s in suits)
-                foreach (var r in ranks)
-                    yield return (s, r.Rank, r.Value);
-        }
-
-        private static void Shuffle<T>(IList<T> list, long seed)
-        {
-            var rng = new Random(unchecked((int)seed));
-            for (int i = list.Count - 1; i > 0; i--)
+                _logger.LogWarning(ex, "Invalid bid conditions for game {GameId}", gameId);
+                throw;
+            }
+            catch (Exception ex)
             {
-                int j = rng.Next(i + 1);
-                (list[i], list[j]) = (list[j], list[i]);
+                _logger.LogError(ex, "Failed to place bid for game {GameId}", gameId);
+                throw; // Controller maps to 500
             }
         }
 
-        private static long MixSeedWithSalt(long baseSeed, int handNumber, int dealerSeat, int attempt, long salt)
-        {
-            unchecked
-            {
-                const long C1 = (long)0x9E3779B97F4A7C15L;
-                const long C2 = (long)0xBF58476D1CE4E5B9L;
-                const long C3 = (long)0x94D049BB133111EBL;
+        #region Private Helper Methods
 
-                long x = baseSeed ^ salt;
-                x ^= ((long)handNumber * C1);
-                x ^= ((long)dealerSeat * C2);
-                x ^= ((long)attempt * C3);
-                x ^= (x << 13);
-                x ^= (x >> 7);
-                x ^= (x << 17);
-                return x;
-            }
+        private static int GetRandomSeat()
+        {
+            return Random.Shared.Next(0, 4);
         }
 
-        private static long NewSalt()
+        private static int GetNextSeat(int currentSeat)
         {
-            Span<byte> b = stackalloc byte[8];
-            RandomNumberGenerator.Fill(b);
-            return BitConverter.ToInt64(b);
+            return (currentSeat + 1) % 4;
         }
 
-        private static CardDto ToCardDto((string Suit, string Rank, int Value) c)
-            => new() { Suit = c.Suit, Rank = c.Rank, Value = c.Value };
-
-        private static bool AnySubsetSumsTo(int[] nums, int target)
+        private static long GenerateSalt()
         {
-            int n = nums.Length;
-            for (int mask = 1; mask < (1 << n); mask++)
-            {
-                int sum = 0;
-                for (int i = 0; i < n; i++)
-                    if ((mask & (1 << i)) != 0) sum += nums[i];
-                if (sum == target) return true;
-            }
-            return false;
+            var bytes = System.Security.Cryptography.RandomNumberGenerator.GetBytes(8);
+            ulong u = BitConverter.ToUInt64(bytes, 0);
+            return (long)(u & 0x7FFFFFFFFFFFFFFF);
         }
+
+        private List<SeepCard> CreateShuffledDeck(long seed, int handNumber, int shuffleAttempt = 1)
+        {
+            var deck = _deckService.CreateStandardDeck();
+            return _deckService.ShuffleDeck(deck, seed, handNumber, shuffleAttempt);
+        }
+        private static CardDto MapToCardDto(SeepCard card)
+        {
+            return card.ToCardDto();
+        }
+
+        #endregion
     }
+
+    // Internal card representation
+    //internal class SeepCard
+    //{
+    //    public string Suit { get; set; } = "";
+    //    public string Rank { get; set; } = "";
+    //    public int Value { get; set; }
+    //}
 }

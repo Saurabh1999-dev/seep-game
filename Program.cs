@@ -29,13 +29,20 @@ builder.Services.AddCors(opt =>
 builder.Services.AddScoped<IGameRepository, GameRepository>();
 
 builder.Services.AddSingleton<IHandSnapshotStore, InMemoryHandSnapshotStore>();
-builder.Services.AddScoped<IHandService, HandService>();
 builder.Services.AddScoped<IGameService, GameService>();
 
 // NEW: bid snapshot store + bid service
 builder.Services.AddSingleton<IBidSnapshotStore, InMemoryBidSnapshotStore>();
 builder.Services.AddScoped<IBidService, BidService>();
-builder.Services.AddSingleton<IBotService, BotService>();
+builder.Services.AddScoped<IHandService, HandService>();
+builder.Services.AddScoped<IDeckService, DeckService>();
+builder.Services.AddScoped<ICaptureValidationService, CaptureValidationService>();
+builder.Services.AddScoped<ISweepDetectionService, SweepDetectionService>();
+builder.Services.AddScoped<IHouseManagementService, HouseManagementService>();
+builder.Services.AddScoped<IScoringService, ScoringService>();
+builder.Services.AddScoped<IPlayerScoreTrackingService, PlayerScoreTrackingService>();
+builder.Services.AddSingleton<IMatchStateStore, InMemoryMatchStateStore>();
+builder.Services.AddScoped<IBotService, BotService>();
 
 var app = builder.Build();
 
